@@ -1,0 +1,166 @@
+{
+  "verificadoEm": "2026-12-15T07:53:00-03:00",
+  "itens": [
+    {
+      "id": "2025-01-16-alimentos-lc-214",
+      "acao": "Conferir a NCM e a classificação tributária de cada produto contra os anexos da lei.",
+      "data": "2025-01-16",
+      "fonteNome": "Portal Contábeis",
+      "fonteUrl": "https://www.contabeis.com.br/noticias/76412/reforma-zera-ibs-e-cbs-da-cesta-basica/",
+      "oficial": false,
+      "resumo": "Regra de base da LC 214/2025. A cesta básica nacional (Anexo I) e hortícolas, frutas e ovos (Anexo XV) têm alíquota zero de IBS e CBS. Os alimentos do Anexo VII têm redução de 60%. O enquadramento é por NCM: pão francês tem zero, pão de forma tem a redução.",
+      "tema": "Alimentos",
+      "titulo": "Alimentos: alíquota zero ou redução de 60%"
+    },
+    {
+      "id": "2026-10-30-devolucao-v153",
+      "acao": "Para devolver itens de várias notas em um documento, referenciar por item.",
+      "data": "2026-10-30",
+      "fonteNome": "Inventti",
+      "fonteUrl": "https://inventti.com.br/reforma-tributaria-nt-2025-002-rtc-v1-53-devolucao-volta-a-aceitar-referencia-no-cabecalho/",
+      "oficial": false,
+      "resumo": "Em produção desde 16/11/2026. A referência pode ir no cabeçalho (refNFe) ou no item, sem usar os dois. O cabeçalho aceita uma nota só: mais de uma gera a rejeição 255. Sem referência nenhuma, a rejeição é a 321.",
+      "tema": "Documentos fiscais",
+      "titulo": "Devolução volta a aceitar a nota original no cabeçalho"
+    },
+    {
+      "id": "2026-11-04-mp-1399-imposto-seletivo",
+      "acao": "Verificar se algum produto vendido se enquadra como bebida açucarada ou alcoólica.",
+      "data": "2026-11-04",
+      "fonteNome": "Fenacon",
+      "fonteUrl": "https://fenacon.org.br/reforma-tributaria/medida-provisoria-regulamenta-o-imposto-seletivo-para-2027/",
+      "oficial": false,
+      "resumo": "A cobrança começa em 2 de fevereiro de 2027. Bebidas açucaradas ficam com 2,6% e cervejas de malte com 4,2%. O conteúdo da medida foi incorporado ao PL 6.155/2026, aprovado pelo Congresso em 10/12/2026 e enviado à sanção.",
+      "tema": "Imposto Seletivo",
+      "titulo": "MP 1.399 define o Imposto Seletivo de 2027"
+    },
+    {
+      "id": "2026-12-01-ato-conjunto-9-pnct",
+      "acao": "Registrar por escrito o fundamento das classificações duvidosas e acompanhar os avisos da Receita e do Comitê Gestor.",
+      "data": "2026-12-01",
+      "dataTexto": "dezembro de 2026",
+      "fonteNome": "Receita Federal",
+      "fonteUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+      "oficial": true,
+      "resumo": "Todos os contribuintes de IBS e CBS entram automaticamente no programa, que vale até 31/12/2027. Ele afasta multa por obrigação acessória quando há dúvida relevante de interpretação e a empresa adotou posição fundamentada e de boa-fé. Não é um perdão geral para erros em nota fiscal. Avisos de cruzamento de dados não abrem fiscalização nem tiram a espontaneidade, mas precisam ser atendidos no prazo.",
+      "tema": "Regulamento",
+      "titulo": "Ato Conjunto 9 cria programa de conformidade para 2027"
+    },
+    {
+      "id": "2026-12-02-decreto-13194",
+      "acao": "Rever como são emitidas as notas de adiantamento e separar a memória de cálculo do estoque de abertura.",
+      "data": "2026-12-02",
+      "fonteNome": "Barbieri Advogados",
+      "fonteUrl": "https://www.barbieriadvogados.com/decreto-13194-2026/",
+      "oficial": false,
+      "resumo": "Entre os ajustes: nota de pagamento antecipado em até 5 dias, com limite no 3º dia do período seguinte; previsão de entrega usada como data do fornecimento, limitada a 90 dias da emissão; e memória de cálculo por item para o estoque de abertura, guardada por 5 anos. A Resolução CGIBS 23 altera o regulamento do IBS.",
+      "tema": "Regulamento",
+      "titulo": "Decreto 13.194 ajusta o regulamento da CBS"
+    },
+    {
+      "id": "2026-12-09-aliquota-cbs-2027",
+      "acao": "Conferir o cadastro de alíquotas no ERP antes de 1º de janeiro.",
+      "data": "2026-12-09",
+      "fonteNome": "Senado Notícias",
+      "fonteUrl": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada",
+      "oficial": true,
+      "resumo": "A alíquota de referência ficou abaixo dos 11,3% calculados pelo TCU. Com o desconto de 0,1 ponto previsto em lei, a alíquota padrão da CBS em 2027 será de 10,4%, mais 0,1% de IBS. A decisão virou a Resolução do Senado 61, publicada no Diário Oficial em 11/12/2026 e já em vigor, segundo veículos especializados.",
+      "tema": "Alíquotas",
+      "titulo": "Senado fixa CBS de 10,5% para 2027"
+    },
+    {
+      "id": "2026-12-09-nt-2025-002-v161",
+      "acao": "Perguntar ao fornecedor do ERP se a versão 1.61 já foi aplicada.",
+      "data": "2026-12-09",
+      "fonteNome": "TecnoSpeed",
+      "fonteUrl": "https://blog.tecnospeed.com.br/nota-tecnica-reforma-tributaria-nfe-nfce/",
+      "oficial": false,
+      "resumo": "Ajusta regras de validação, com implantação imediata na maior parte. A devolução tratada nesta versão é a de tributo (cashback da CBS), não a de mercadoria. Uma regra nova confere o código de crédito presumido e pode gerar a rejeição 1368.",
+      "tema": "Documentos fiscais",
+      "titulo": "NT 2025.002 chega à versão 1.61"
+    },
+    {
+      "id": "2026-12-10-pl-6155-imposto-seletivo",
+      "acao": "Se a empresa vende bebidas alcoólicas ou açucaradas, esperar a lei sancionada para fechar a parametrização.",
+      "data": "2026-12-10",
+      "fonteNome": "Agência Câmara",
+      "fonteUrl": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+      "oficial": true,
+      "resumo": "A Câmara incorporou a MP 1.399 ao PL 6.155/2026. O Congresso concluiu a votação em 10/12 e o texto foi enviado à sanção em 11/12. A versão da Câmara mantém 2,6% para bebidas açucaradas e cobrança a partir de 02/02/2027; o Senado fez emendas, e não foi possível conferir se elas mexeram nessa parte. Segundo o Atlas Público, fonte não oficial, o prazo de sanção vai até 04/01/2027.",
+      "tema": "Imposto Seletivo",
+      "titulo": "Regras do Imposto Seletivo de 2027 vão à sanção no PL 6.155"
+    },
+    {
+      "id": "2026-12-11-in-2355-creditos-pis-cofins",
+      "acao": "Conferir os saldos de crédito por trimestre antes de transmitir a EFD-Contribuições de dezembro.",
+      "data": "2026-12-11",
+      "fonteNome": "Receita Federal",
+      "fonteUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+      "oficial": true,
+      "resumo": "A IN RFB 2.355 cria o Pedido de Utilização de Créditos (PUC), feito no PER/DCOMP. Ele vale para créditos não cumulativos disponíveis em 31/12/2026 e só abate débitos próprios da CBS. Os saldos são puxados da EFD-Contribuições de dezembro de 2026, com um pedido por tributo e trimestre. Depois de deferido, o valor entra sozinho na apuração assistida.",
+      "tema": "Créditos",
+      "titulo": "Saldo de PIS/Cofins poderá abater a CBS por meio do PUC"
+    },
+    {
+      "id": "2026-12-14-ato-conjunto-12",
+      "acao": "Ler no ato a parte da NF-e e conferir se ele já trata da substituição de nota com erro, que dependia de ato conjunto.",
+      "data": "2026-12-14",
+      "fonteNome": "Receita Federal",
+      "fonteUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "oficial": true,
+      "resumo": "Receita e Comitê Gestor do IBS juntaram em uma norma só as regras de emissão, eventos e cancelamento dos documentos fiscais, NF-e incluída. Alíquotas e bases de cálculo não mudam. Prazos nacionais de cancelamento para nove tipos de documento só valem a partir de 2028.",
+      "tema": "Documentos fiscais",
+      "titulo": "Ato Conjunto 12 reúne as regras de 18 documentos fiscais"
+    },
+    {
+      "id": "2026-12-nt-2025-002-v160",
+      "acao": "Testar no ERP o recebimento desse tipo de nota.",
+      "data": "2026-12-01",
+      "dataTexto": "dezembro de 2026",
+      "fonteNome": "TecnoSpeed",
+      "fonteUrl": "https://blog.tecnospeed.com.br/nota-tecnica-reforma-tributaria-nfe-nfce/",
+      "oficial": false,
+      "resumo": "A versão 1.60 da NT 2025.002 criou a Nota de Débito tipo 09, emitida pelo destinatário que recusa parte da entrega. O novo schema tinha produção marcada para 14/12/2026. Outras regras entram em março e abril de 2027.",
+      "tema": "Documentos fiscais",
+      "titulo": "Recusa parcial na entrega ganha Nota de Débito própria"
+    }
+  ],
+  "prazos": [
+    {
+      "id": "2027-01-01-cbs",
+      "data": "2027-01-01",
+      "detalhe": "Substitui PIS e Cofins. O IBS segue em 0,1%.",
+      "titulo": "início da cobrança da CBS"
+    },
+    {
+      "id": "2027-02-02-imposto-seletivo",
+      "data": "2027-02-02",
+      "detalhe": "Começa a cobrança, com bebidas açucaradas e alcoólicas na lista.",
+      "titulo": "Imposto Seletivo"
+    },
+    {
+      "id": "2027-02-22-nt160-homologacao",
+      "data": "2027-02-22",
+      "detalhe": "Novas regras em homologação.",
+      "titulo": "NT 2025.002 v1.60, etapa 2"
+    },
+    {
+      "id": "2027-03-22-nt160-producao",
+      "data": "2027-03-22",
+      "detalhe": "Novas regras em produção.",
+      "titulo": "NT 2025.002 v1.60, etapa 2"
+    },
+    {
+      "id": "2027-04-26-nt160-etapa3",
+      "data": "2027-04-26",
+      "detalhe": "Produção das regras de estorno, referenciamento e notas de ajuste.",
+      "titulo": "NT 2025.002 v1.60, etapa 3"
+    },
+    {
+      "id": "2028-01-01-cancelamento",
+      "data": "2028-01-01",
+      "detalhe": "Para nove tipos de documento fiscal.",
+      "titulo": "Prazos nacionais de cancelamento"
+    }
+  ]
+}

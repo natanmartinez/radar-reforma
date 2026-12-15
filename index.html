@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar da reforma tributária</title>
+<meta name="description" content="Painel que acompanha as mudanças da reforma tributária brasileira (IBS, CBS e Imposto Seletivo): próximos prazos, novidades, o que fazer e a fonte.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#0c0a09,#f7efeb);--soft:light-dark(#57504c,#b9aca5);--line:light-dark(#d9d4d1,#3b302b);--hot:#ff4a1c;--link:light-dark(#b52b05,#ff8a69)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0;max-width:68ch;overflow-wrap:anywhere}a{color:var(--link)}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+header .in{padding-block:22px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between}
+h1{font-size:clamp(32px,5vw,44px)}#estado{font-size:14px;color:var(--soft)}
+#topo{background:var(--hot);color:#0c0a09}
+#topo .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;padding-block:clamp(24px,4vw,48px)}
+.big{font-size:clamp(120px,24vw,290px);line-height:.8;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#prox h2{font-size:clamp(24px,3vw,34px);margin-top:18px}#prox p{margin-top:6px}
+#agenda{list-style:none;margin:0;padding:0;align-self:end}
+#agenda li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;padding:12px 0;border-top:2px solid #0c0a09}
+#agenda b{font-weight:600}#agenda time{font-weight:600;font-variant-numeric:tabular-nums}
+#agenda span{display:block;font-size:14px}
+#filtros{display:flex;flex-wrap:wrap;gap:10px;padding-top:32px;align-items:center}
+#filtros h2{font-size:34px;flex:1 1 100%}
+input[type=search],select,button{font:inherit;font-size:16px;min-height:44px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);padding:8px 12px}
+input[type=search]{flex:1 1 220px}select{flex:0 1 220px}button{cursor:pointer}
+#filtros label{display:flex;gap:8px;align-items:center;min-height:44px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--hot)}
+#conta{font-size:14px;color:var(--soft);padding-top:12px}
+article{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 32px;padding:26px 0;border-top:1.5px solid var(--line)}
+article:first-child{border-top:0}
+article h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:8px}
+.meta{font-size:14px;color:var(--soft)}.meta time{display:block;color:var(--ink);font-weight:600}
+.nova{display:inline-block;background:var(--hot);color:#0c0a09;font-weight:600;padding:1px 8px;margin-top:6px}
+.faz{margin-top:12px;font-weight:500}.faz b{font-weight:600;color:var(--link)}
+.pe{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:12px;font-size:14px}
+.pe button{font-size:14px;border-color:var(--line)}
+#vazio{padding:40px 0}footer{border-top:1.5px solid var(--line);margin-top:24px}footer .in{padding-block:22px 40px;font-size:14px;color:var(--soft)}
+@media(max-width:640px){#topo .in{grid-template-columns:minmax(0,1fr)}#agenda li{grid-template-columns:96px minmax(0,1fr)}article{grid-template-columns:minmax(0,1fr)}.meta time{display:inline}.nova{margin:0 0 0 6px}}
+</style></head><body>
+<header><div class="in"><h1>Radar da reforma tributária</h1><p id="estado" role="status">Carregando…</p></div></header>
+<section id="topo" aria-label="Próximos prazos"><div class="in">
+<div id="prox"><div class="big" id="dias">–</div><h2 id="proxT">Carregando prazos…</h2><p id="proxD"></p></div>
+<ol id="agenda"></ol></div></section>
+<main class="in"><div id="filtros"><h2>Novidades</h2>
+<input type="search" id="busca" placeholder="Buscar: devolução, CBS, NT…" aria-label="Buscar nas novidades">
+<select id="tema" aria-label="Filtrar por tema"><option value="">Todos os temas</option></select>
+<label><input type="checkbox" id="soNovas"> Só não lidas</label>
+<button id="todas">Marcar todas como lidas</button></div>
+<p id="conta" role="status"></p><div id="lista"></div><p id="vazio" hidden></p></main>
+<footer><div class="in"><p>Resumos feitos pelo Claude, uma inteligência artificial, a partir das fontes indicadas. Servem para avisar, não substituem a norma: confira o texto oficial antes de mudar um processo. As marcas de lida ficam só neste navegador.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=String(x);return e};
+const dt=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const fmt=s=>{const d=dt(s);return d?d.toLocaleDateString('pt-BR',{day:'2-digit',month:'short',year:'numeric'}).replace(/ de /g,' ').replace('.',''):''};
+const hoje=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+let itens=[],prazos=[],lidas=new Set();
+try{lidas=new Set(JSON.parse(localStorage.getItem('radar-lidas')||'[]'))}catch{}
+const salva=()=>{try{localStorage.setItem('radar-lidas',JSON.stringify([...lidas]))}catch{}};
+
+const drawPrazos=()=>{
+  const h=hoje(),f=prazos.filter(p=>dt(p.data)&&dt(p.data)>=h).sort((a,b)=>a.data<b.data?-1:1);
+  $('agenda').replaceChildren();
+  if(!f.length){$('dias').textContent='–';$('proxT').textContent='Nenhum prazo à frente';$('proxD').textContent='Quando uma data nova for publicada, ela aparece aqui.';return}
+  const p=f[0],n=Math.round((dt(p.data)-h)/864e5);
+  $('dias').textContent=n;
+  $('proxT').textContent=(n===0?'É hoje: ':n===1?'dia para: ':'dias para: ')+p.titulo;
+  $('proxD').textContent=fmt(p.data)+(p.detalhe?'. '+p.detalhe:'');
+  for(const q of f.slice(1,7)){const li=el('li'),d=el('div');d.append(el('b','',q.titulo));if(q.detalhe)d.append(el('span','',q.detalhe));li.append(el('time','',fmt(q.data)),d);$('agenda').append(li)}
+};
+const drawItens=()=>{
+  const t=$('tema'),v=t.value,ts=[...new Set(itens.map(i=>i.tema).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt'));
+  if([...t.options].slice(1).map(o=>o.value).join('|')!==ts.join('|')){t.replaceChildren(new Option('Todos os temas',''),...ts.map(x=>new Option(x,x)));t.value=ts.includes(v)?v:''}
+  const n=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(),b=n($('busca').value.trim());
+  const f=itens.filter(i=>(!t.value||i.tema===t.value)&&(!$('soNovas').checked||!lidas.has(i.id))&&(!b||n([i.titulo,i.resumo,i.acao,i.tema].join(' ')).includes(b))).sort((a,c)=>a.data<c.data?1:a.data>c.data?-1:0);
+  const nl=itens.filter(i=>!lidas.has(i.id)).length;
+  $('conta').textContent=itens.length?f.length+(f.length===1?' novidade, ':' novidades, ')+nl+(nl===1?' não lida no total':' não lidas no total'):'';
+  $('todas').disabled=!nl;
+  $('vazio').hidden=!!f.length;
+  $('vazio').textContent=itens.length?'Nada com esses filtros.':'Ainda não há novidades registradas.';
+  $('lista').replaceChildren(...f.map(i=>{
+    const a=el('article'),m=el('div','meta'),c=el('div'),lida=lidas.has(i.id);
+    m.append(el('time','',i.dataTexto||fmt(i.data)),el('span','',' '+(i.tema||'')));
+    if(!lida){m.append(document.createTextNode(' '),el('span','nova','Não lida'))}
+    c.append(el('h3','',i.titulo),el('p','',i.resumo));
+    if(i.acao){const p=el('p','faz');p.append(el('b','','O que fazer: '),i.acao);c.append(p)}
+    const pe=el('div','pe');
+    if(/^https:\/\//.test(i.fonteUrl||'')){const l=el('a','',i.fonteNome||'Fonte');l.href=i.fonteUrl;l.target='_blank';l.rel='noopener';pe.append(l)}
+    pe.append(el('span','',i.oficial===true?'Fonte oficial':'Fonte não oficial'));
+    const bt=el('button','',lida?'Marcar como não lida':'Marcar como lida');
+    bt.onclick=()=>{lida?lidas.delete(i.id):lidas.add(i.id);salva();drawItens()};
+    pe.append(bt);c.append(pe);a.append(m,c);return a}));
+};
+(async()=>{
+  try{
+    const r=await fetch('dados.json',{cache:'no-cache',signal:AbortSignal.timeout(15000)});
+    if(!r.ok)throw 0;
+    const j=await r.json();
+    itens=j.itens||[];prazos=j.prazos||[];
+    $('busca').oninput=$('tema').onchange=$('soNovas').onchange=drawItens;
+    $('todas').onclick=()=>{itens.forEach(i=>lidas.add(i.id));salva();drawItens()};
+    drawPrazos();drawItens();
+    const d=j.verificadoEm?new Date(j.verificadoEm):null;
+    if(!d||isNaN(d)){$('estado').textContent='Ainda sem verificação registrada';return}
+    $('estado').textContent='Última verificação: '+d.toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'})+((Date.now()-d)/864e5>4?'. Pode haver novidades ainda não registradas.':'');
+  }catch{$('estado').textContent='Não foi possível carregar as novidades. Recarregue a página.';$('proxT').textContent='Prazos indisponíveis'}
+})();
+}
+</script></body></html>
