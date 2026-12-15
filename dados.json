@@ -48,14 +48,25 @@
     },
     {
       "id": "2026-12-02-decreto-13194",
-      "acao": "Rever como são emitidas as notas de adiantamento e separar a memória de cálculo do estoque de abertura.",
+      "acao": "Rever como são emitidas as notas de adiantamento, conferir a previsão de entrega no ERP e preparar a memória de cálculo do estoque de abertura.",
       "data": "2026-12-02",
-      "fonteNome": "Barbieri Advogados",
-      "fonteUrl": "https://www.barbieriadvogados.com/decreto-13194-2026/",
-      "oficial": false,
-      "resumo": "Entre os ajustes: nota de pagamento antecipado em até 5 dias, com limite no 3º dia do período seguinte; previsão de entrega usada como data do fornecimento, limitada a 90 dias da emissão; e memória de cálculo por item para o estoque de abertura, guardada por 5 anos. A Resolução CGIBS 23 altera o regulamento do IBS.",
+      "fonteNome": "Planalto",
+      "fonteUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+      "oficial": true,
+      "resumo": "Em vigor desde 02/12/2026; só as mudanças dos arts. 528 a 536 (Zona Franca de Manaus e Áreas de Livre Comércio) começam em 01/01/2027. Nota de pagamento antecipado sai em até 5 dias, com limite no 3º dia do período de apuração seguinte. A previsão de entrega informada na nota vale como data do fornecimento, limitada a 90 dias da emissão. O crédito presumido do estoque de abertura exige memória de cálculo por item, guardada por pelo menos 5 anos.",
       "tema": "Regulamento",
       "titulo": "Decreto 13.194 ajusta o regulamento da CBS"
+    },
+    {
+      "id": "2026-12-02-resolucao-cgibs-23",
+      "acao": "Aplicar ao IBS os mesmos ajustes feitos para a CBS nas notas de adiantamento e na previsão de entrega.",
+      "data": "2026-12-02",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
+      "oficial": true,
+      "resumo": "Repete no IBS a maior parte das mudanças que o Decreto 13.194 fez na CBS, como pagamento antecipado, previsão de entrega e manutenção de créditos com alíquota zero. Em vigor desde 02/12/2026, com exceções: os arts. 515, 525 e 526 valem a partir de 01/01/2027, e os arts. 517, 518, 528, 529, 535, 536-A, 555 e 562, a partir de 01/01/2029. A substituição de nota com erro foi prevista, mas depende de ato conjunto da Receita e do Comitê Gestor.",
+      "tema": "Regulamento",
+      "titulo": "Resolução CGIBS 23 ajusta o regulamento do IBS"
     },
     {
       "id": "2026-12-09-aliquota-cbs-2027",
