@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-15T08:13:57-03:00",
+  "verificadoEm": "2026-12-16T06:39:03-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -47,6 +47,17 @@
       "titulo": "Ato Conjunto 9 cria programa de conformidade para 2027"
     },
     {
+      "id": "2026-12-02-ato-tecnico-conjunto-13",
+      "acao": "Confirmar com o fornecedor do ERP que essas versões já estão em produção e acompanhar as rejeições.",
+      "data": "2026-12-02",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+      "oficial": true,
+      "resumo": "O ato, assinado em 30/11/2026, passou para 14/12/2026 a entrada em produção das notas técnicas que aprova para NF-e, NFC-e, CT-e, BP-e, NFCom, NF3e, NFAg e NFGas. Na NF-e e na NFC-e, são as notas 2026.005 (Simples Nacional), 2026.006 (vinculação com o pagamento) e 2026.008 (valor líquido). Continuam valendo as datas diferentes escritas nas próprias notas técnicas. O adiamento não alcança a NFS-e nem a DeRE.",
+      "tema": "Documentos fiscais",
+      "titulo": "Ato Técnico 13 adia notas técnicas para 14/12/2026"
+    },
+    {
       "id": "2026-12-02-decreto-13194",
       "acao": "Rever como são emitidas as notas de adiantamento, conferir a previsão de entrega no ERP e preparar a memória de cálculo do estoque de abertura.",
       "data": "2026-12-02",
@@ -58,6 +69,28 @@
       "titulo": "Decreto 13.194 ajusta o regulamento da CBS"
     },
     {
+      "id": "2026-12-02-nt-2026-006-pagamento",
+      "acao": "Mapear com o financeiro como ligar cada nota ao seu pagamento e perguntar ao fornecedor do ERP se os campos já existem.",
+      "data": "2026-12-02",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+      "oficial": true,
+      "resumo": "A versão 1.02 foi aprovada pelo Ato Técnico Conjunto 13, com produção em 14/12/2026, salvo datas próprias previstas na nota. Ela prepara a NF-e e a NFC-e para ligar cada documento à transação de pagamento, base do split payment. Segundo a Carmelitas, escritório contábil e fonte não oficial, esses campos são preparatórios e não são exigidos em 2026; o uso depende da implantação do mecanismo, prevista a partir de 2027.",
+      "tema": "Split payment",
+      "titulo": "Vinculação da nota com o pagamento (NT 2026.006 v1.02)"
+    },
+    {
+      "id": "2026-12-02-nt-2026-008-valor-liquido",
+      "acao": "Emitir notas de teste e conferir se o ERP preenche o valor líquido de cada item.",
+      "data": "2026-12-02",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+      "oficial": true,
+      "resumo": "A versão 1.02 foi aprovada pelo Ato Técnico Conjunto 13, com produção em 14/12/2026, salvo datas próprias previstas na nota. Ela trata do valor líquido do item, sem os tributos. Segundo a Carmelitas, escritório contábil e fonte não oficial, a regra NB01-30, sobre ICMS em pagamento antecipado, só entra em produção em 01/03/2027, e as regras VB01-10 e VB01-20 ainda não têm data. O texto da nota não foi aberto para conferir essas exceções.",
+      "tema": "Documentos fiscais",
+      "titulo": "Valor líquido do item na NF-e e NFC-e (NT 2026.008 v1.02)"
+    },
+    {
       "id": "2026-12-02-resolucao-cgibs-23",
       "acao": "Aplicar ao IBS os mesmos ajustes feitos para a CBS nas notas de adiantamento e na previsão de entrega.",
       "data": "2026-12-02",
@@ -67,6 +100,28 @@
       "resumo": "Repete no IBS a maior parte das mudanças que o Decreto 13.194 fez na CBS, como pagamento antecipado, previsão de entrega e manutenção de créditos com alíquota zero. Em vigor desde 02/12/2026, com exceções: os arts. 515, 525 e 526 valem a partir de 01/01/2027, e os arts. 517, 518, 528, 529, 535, 536-A, 555 e 562, a partir de 01/01/2029. A substituição de nota com erro foi prevista, mas depende de ato conjunto da Receita e do Comitê Gestor.",
       "tema": "Regulamento",
       "titulo": "Resolução CGIBS 23 ajusta o regulamento do IBS"
+    },
+    {
+      "id": "2026-12-05-nt-2026-010-danfe",
+      "acao": "Perguntar ao fornecedor do ERP quando o novo DANFE entra e avisar recebimento e clientes de que o preço impresso pode diferir do XML.",
+      "data": "2026-12-05",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf",
+      "oficial": true,
+      "resumo": "O Ato Técnico Conjunto 14, oficial, aprovou a versão 1.10 da nota, mas não traz datas de produção. Segundo a Inventti, fonte não oficial, o novo leiaute valia desde 01/12/2026 e as regras da versão 1.10 podem entrar até janeiro de 2027, sem dia definido. Ainda segundo ela, o DANFE passa a mostrar o preço comercial já com IBS, CBS e IS, que pode diferir do valor do XML. Não foi possível abrir o texto da nota no Portal da NF-e para conferir.",
+      "tema": "Documentos fiscais",
+      "titulo": "DANFE ganha leiaute com IBS, CBS e IS (NT 2026.010 v1.10)"
+    },
+    {
+      "id": "2026-12-05-nt-2026-011-eventos",
+      "acao": "Planejar com o fornecedor do ERP os testes dos novos eventos, começando pelo de devolução de vendas anteriores a 2027.",
+      "data": "2026-12-05",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf",
+      "oficial": true,
+      "resumo": "A versão 1.00 foi aprovada pelo Ato Técnico Conjunto 14, que não traz datas, e substitui a parte de eventos da NT 2025.002. As datas a seguir vêm de uma cópia da nota no Portal SPED Brasil, site não oficial. Um primeiro grupo, que inclui a CBS em devoluções de vendas anteriores a 2027 e o aceite de crédito por nota de débito, entra em produção em 18/01/2027. O segundo grupo, com pagamento antecipado e estornos de crédito, entra em 05/04/2027.",
+      "tema": "Documentos fiscais",
+      "titulo": "Eventos de IBS e CBS ganham nota técnica própria (NT 2026.011)"
     },
     {
       "id": "2026-12-09-aliquota-cbs-2027",
@@ -124,6 +179,17 @@
       "titulo": "Ato Conjunto 12 reúne as regras de 18 documentos fiscais"
     },
     {
+      "id": "2026-12-15-ato-conjunto-13-ipca",
+      "acao": "Se a empresa compra de produtor rural, acompanhar o limite de receita atualizado para saber quem é contribuinte.",
+      "data": "2026-12-15",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
+      "oficial": true,
+      "resumo": "O ato fixa o IPCA como índice de atualização dos valores previstos nos regulamentos, como o limite de receita do produtor rural não contribuinte e os redutores de imóveis. Se o IBGE atrasar a divulgação, vale um índice provisório, e a diferença é acertada depois por documento de ajuste. O texto traz o método de cálculo, mas não os valores já corrigidos. Não é o mesmo que o Ato Técnico Conjunto 13, que trata de notas técnicas.",
+      "tema": "Regulamento",
+      "titulo": "Ato Conjunto 13 define o IPCA para corrigir valores de CBS e IBS"
+    },
+    {
       "id": "2026-12-nt-2025-002-v160",
       "acao": "Testar no ERP o recebimento desse tipo de nota.",
       "data": "2026-12-01",
@@ -150,6 +216,12 @@
       "titulo": "Sanção ou veto do PL 6.155"
     },
     {
+      "id": "2027-01-18-nt-2026-011-grupo1",
+      "data": "2027-01-18",
+      "detalhe": "Produção dos eventos de devolução de vendas anteriores a 2027 e de aceite de crédito por nota de débito, segundo cópia não oficial da nota.",
+      "titulo": "NT 2026.011, primeiro grupo de eventos"
+    },
+    {
       "id": "2027-02-02-imposto-seletivo",
       "data": "2027-02-02",
       "detalhe": "Começa a cobrança, com bebidas açucaradas e alcoólicas na lista.",
@@ -166,6 +238,12 @@
       "data": "2027-03-22",
       "detalhe": "Novas regras em produção.",
       "titulo": "NT 2025.002 v1.60, etapa 2"
+    },
+    {
+      "id": "2027-04-05-nt-2026-011-grupo2",
+      "data": "2027-04-05",
+      "detalhe": "Produção dos eventos de pagamento antecipado e de estorno de crédito, segundo cópia não oficial da nota.",
+      "titulo": "NT 2026.011, segundo grupo de eventos"
     },
     {
       "id": "2027-04-26-nt160-etapa3",
