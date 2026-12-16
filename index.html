@@ -37,19 +37,19 @@ article h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:8px}
 .faz{margin-top:12px;font-weight:500}.faz b{font-weight:600;color:var(--link)}
 .pe{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:12px;font-size:14px}
 .pe button{font-size:14px;border-color:var(--line)}
-#vazio{padding:40px 0}footer{border-top:1.5px solid var(--line);margin-top:24px}footer .in{padding-block:22px 40px;font-size:14px;color:var(--soft)}
+#vazio{padding:40px 0}[hidden]{display:none!important}#volta{padding-top:20px}#volta a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}#volta+#filtros{padding-top:32px}#volta:not([hidden])+#filtros{padding-top:8px}#fim{padding:8px 0 32px}#fim a,#fim button{display:inline-flex;align-items:center;min-height:48px;padding:8px 20px;font-weight:600;text-decoration:none;border:0;background:var(--ink);color:var(--bg)}footer{border-top:1.5px solid var(--line);margin-top:24px}footer .in{padding-block:22px 40px;font-size:14px;color:var(--soft)}
 @media(max-width:640px){#topo .in{grid-template-columns:minmax(0,1fr)}#agenda li{grid-template-columns:96px minmax(0,1fr)}article{grid-template-columns:minmax(0,1fr)}.meta time{display:inline}.nova{margin:0 0 0 6px}}
 </style></head><body>
 <header><div class="in"><h1>Radar da reforma tributária</h1><p id="estado" role="status">Carregando…</p></div></header>
 <section id="topo" aria-label="Próximos prazos"><div class="in">
 <div id="prox"><div class="big" id="dias">–</div><h2 id="proxT">Carregando prazos…</h2><p id="proxD"></p></div>
 <ol id="agenda"></ol></div></section>
-<main class="in"><div id="filtros"><h2>Novidades</h2>
+<main class="in"><p id="volta" hidden><a href="#inicio">← Voltar ao início</a></p><div id="filtros"><h2 id="tituloLista" tabindex="-1">Novidades recentes</h2>
 <input type="search" id="busca" placeholder="Buscar: devolução, CBS, NT…" aria-label="Buscar nas novidades">
 <select id="tema" aria-label="Filtrar por tema"><option value="">Todos os temas</option></select>
 <label><input type="checkbox" id="soNovas"> Só não lidas</label>
 <button id="todas">Marcar todas como lidas</button></div>
-<p id="conta" role="status"></p><div id="lista"></div><p id="vazio" hidden></p></main>
+<p id="conta" role="status"></p><div id="lista"></div><p id="vazio" hidden></p><p id="fim" hidden><a id="verTodas" href="#novidades">Ver todas as novidades</a><button id="mais">Mostrar mais</button></p></main>
 <footer><div class="in"><p>Resumos feitos pelo Claude, uma inteligência artificial, a partir das fontes indicadas. Servem para avisar, não substituem a norma: confira o texto oficial antes de mudar um processo. As marcas de lida ficam só neste navegador.</p></div></footer>
 <script>
 {
@@ -62,6 +62,8 @@ let itens=[],prazos=[],lidas=new Set();
 try{lidas=new Set(JSON.parse(localStorage.getItem('radar-lidas')||'[]'))}catch{}
 const salva=()=>{try{localStorage.setItem('radar-lidas',JSON.stringify([...lidas]))}catch{}};
 
+const LOTE=10,tudo=()=>location.hash==='#novidades';
+let qtd=LOTE;
 const drawPrazos=()=>{
   const h=hoje(),f=prazos.filter(p=>dt(p.data)&&dt(p.data)>=h).sort((a,b)=>a.data<b.data?-1:1);
   $('agenda').replaceChildren();
@@ -76,11 +78,15 @@ const drawItens=()=>{
   const t=$('tema'),v=t.value,ts=[...new Set(itens.map(i=>i.tema).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt'));
   if([...t.options].slice(1).map(o=>o.value).join('|')!==ts.join('|')){t.replaceChildren(new Option('Todos os temas',''),...ts.map(x=>new Option(x,x)));t.value=ts.includes(v)?v:''}
   const n=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(),b=n($('busca').value.trim());
-  const f=itens.filter(i=>(!t.value||i.tema===t.value)&&(!$('soNovas').checked||!lidas.has(i.id))&&(!b||n([i.titulo,i.resumo,i.acao,i.tema].join(' ')).includes(b))).sort((a,c)=>a.data<c.data?1:a.data>c.data?-1:0);
+  const T=tudo(),todos=itens.filter(i=>!T||(!t.value||i.tema===t.value)&&(!$('soNovas').checked||!lidas.has(i.id))&&(!b||n([i.titulo,i.resumo,i.acao,i.tema].join(' ')).includes(b))).sort((a,c)=>a.data<c.data?1:a.data>c.data?-1:a.id<c.id?-1:1),f=todos.slice(0,T?qtd:5);
   const nl=itens.filter(i=>!lidas.has(i.id)).length;
-  $('conta').textContent=itens.length?f.length+(f.length===1?' novidade, ':' novidades, ')+nl+(nl===1?' não lida no total':' não lidas no total'):'';
+  $('conta').textContent=itens.length?(T?todos.length+(todos.length===1?' novidade, ':' novidades, '):'As '+f.length+' mais recentes de '+itens.length+', ')+nl+(nl===1?' não lida no total':' não lidas no total'):'';
   $('todas').disabled=!nl;
   $('vazio').hidden=!!f.length;
+  const resta=todos.length-f.length;
+  $('verTodas').hidden=T;$('verTodas').textContent='Ver todas as '+itens.length+' novidades';
+  $('mais').hidden=!T;$('mais').textContent='Mostrar mais ('+resta+')';
+  $('fim').hidden=!resta;
   $('vazio').textContent=itens.length?'Nada com esses filtros.':'Ainda não há novidades registradas.';
   $('lista').replaceChildren(...f.map(i=>{
     const a=el('article'),m=el('div','meta'),c=el('div'),lida=lidas.has(i.id);
@@ -95,13 +101,23 @@ const drawItens=()=>{
     bt.onclick=()=>{lida?lidas.delete(i.id):lidas.add(i.id);salva();drawItens()};
     pe.append(bt);c.append(pe);a.append(m,c);return a}));
 };
+const mostra=()=>{
+  const T=tudo();qtd=LOTE;
+  $('topo').hidden=T;$('volta').hidden=!T;
+  for(const e of $('filtros').children)if(e.tagName!=='H2')e.hidden=!T;
+  $('tituloLista').textContent=T?'Todas as novidades':'Novidades recentes';
+  if(itens.length)drawItens();
+};
+$('mais').onclick=()=>{qtd+=LOTE;drawItens()};
+addEventListener('hashchange',()=>{mostra();scrollTo(0,0);$('tituloLista').focus({preventScroll:true})});
+mostra();
 (async()=>{
   try{
     const r=await fetch('dados.json',{cache:'no-cache',signal:AbortSignal.timeout(15000)});
     if(!r.ok)throw 0;
     const j=await r.json();
     itens=j.itens||[];prazos=j.prazos||[];
-    $('busca').oninput=$('tema').onchange=$('soNovas').onchange=drawItens;
+    $('busca').oninput=$('tema').onchange=$('soNovas').onchange=()=>{qtd=LOTE;drawItens()};
     $('todas').onclick=()=>{itens.forEach(i=>lidas.add(i.id));salva();drawItens()};
     drawPrazos();drawItens();
     const d=j.verificadoEm?new Date(j.verificadoEm):null;
