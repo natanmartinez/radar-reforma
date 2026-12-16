@@ -18,7 +18,7 @@ h1{font-size:clamp(32px,5vw,44px)}#estado{font-size:14px;color:var(--soft)}
 #topo .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;padding-block:clamp(24px,4vw,48px)}
 .big{font-size:clamp(120px,24vw,290px);line-height:.8;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 #prox h2{font-size:clamp(24px,3vw,34px);margin-top:18px}#prox p{margin-top:6px}
-#agenda{list-style:none;margin:0;padding:0;align-self:end}
+#datas{align-self:end}#agN{font-size:14px;font-weight:600;padding-bottom:10px}#agenda{list-style:none;margin:0;padding:0 14px 0 0;max-height:min(400px,65vh);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#0c0a09 #ff8a69}#agenda:focus-visible{outline-color:#0c0a09}
 #agenda li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;padding:12px 0;border-top:2px solid #0c0a09}
 #agenda b{font-weight:600}#agenda time{font-weight:600;font-variant-numeric:tabular-nums}
 #agenda span{display:block;font-size:14px}
@@ -43,7 +43,7 @@ article h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:8px}
 <header><div class="in"><h1>Radar da reforma tributária</h1><p id="estado" role="status">Carregando…</p></div></header>
 <section id="topo" aria-label="Próximos prazos"><div class="in">
 <div id="prox"><div class="big" id="dias">–</div><h2 id="proxT">Carregando prazos…</h2><p id="proxD"></p></div>
-<ol id="agenda"></ol></div></section>
+<div id="datas"><p id="agN" hidden></p><ol id="agenda" tabindex="0" aria-label="Todos os próximos prazos"></ol></div></div></section>
 <main class="in"><p id="volta" hidden><a href="#inicio">← Voltar ao início</a></p><div id="filtros"><h2 id="tituloLista" tabindex="-1">Novidades recentes</h2>
 <input type="search" id="busca" placeholder="Buscar: devolução, CBS, NT…" aria-label="Buscar nas novidades">
 <select id="tema" aria-label="Filtrar por tema"><option value="">Todos os temas</option></select>
@@ -66,13 +66,14 @@ const LOTE=10,tudo=()=>location.hash==='#novidades';
 let qtd=LOTE;
 const drawPrazos=()=>{
   const h=hoje(),f=prazos.filter(p=>dt(p.data)&&dt(p.data)>=h).sort((a,b)=>a.data<b.data?-1:1);
-  $('agenda').replaceChildren();
+  $('agenda').replaceChildren();$('agN').hidden=true;
   if(!f.length){$('dias').textContent='–';$('proxT').textContent='Nenhum prazo à frente';$('proxD').textContent='Quando uma data nova for publicada, ela aparece aqui.';return}
   const p=f[0],n=Math.round((dt(p.data)-h)/864e5);
   $('dias').textContent=n;
   $('proxT').textContent=(n===0?'É hoje: ':n===1?'dia para: ':'dias para: ')+p.titulo;
   $('proxD').textContent=fmt(p.data)+(p.detalhe?'. '+p.detalhe:'');
-  for(const q of f.slice(1,7)){const li=el('li'),d=el('div');d.append(el('b','',q.titulo));if(q.detalhe)d.append(el('span','',q.detalhe));li.append(el('time','',fmt(q.data)),d);$('agenda').append(li)}
+  const r=f.length-1;$('agN').hidden=!r;$('agN').textContent=r===1?'Depois vem mais 1 prazo':'Depois vêm mais '+r+' prazos'+(r>4?', role para ver todos':'');
+  for(const q of f.slice(1)){const li=el('li'),d=el('div');d.append(el('b','',q.titulo));if(q.detalhe)d.append(el('span','',q.detalhe));li.append(el('time','',fmt(q.data)),d);$('agenda').append(li)}
 };
 const drawItens=()=>{
   const t=$('tema'),v=t.value,ts=[...new Set(itens.map(i=>i.tema).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt'));
