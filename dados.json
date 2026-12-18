@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-17T06:43:30-03:00",
+  "verificadoEm": "2026-12-18T06:50:00-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -30,7 +30,7 @@
       "fonteNome": "Fenacon",
       "fonteUrl": "https://fenacon.org.br/reforma-tributaria/medida-provisoria-regulamenta-o-imposto-seletivo-para-2027/",
       "oficial": false,
-      "resumo": "A cobrança começa em 2 de fevereiro de 2027. Bebidas açucaradas ficam com 2,6% e cervejas de malte com 4,2%. O conteúdo da medida foi incorporado ao PL 6.155/2026, aprovado pelo Congresso em 10/12/2026 e sancionado como Lei 15.588, publicada em 16/12/2026, segundo a Teletime, fonte não oficial. Os números acima são os da medida provisória e ainda precisam ser conferidos no texto da lei.",
+      "resumo": "A cobrança começa em 2 de fevereiro de 2027. Bebidas açucaradas ficam com 2,6% e cervejas de malte com 4,2%. O conteúdo da medida foi incorporado ao PL 6.155/2026, aprovado pelo Congresso em 10/12/2026 e sancionado como Lei 15.588, de 15/12/2026. Os números acima são os da medida provisória e ainda precisam ser conferidos nos anexos da lei.",
       "tema": "Imposto Seletivo",
       "titulo": "MP 1.399 define o Imposto Seletivo de 2027"
     },
@@ -152,7 +152,7 @@
       "fonteNome": "Agência Câmara",
       "fonteUrl": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
       "oficial": true,
-      "resumo": "A Câmara incorporou a MP 1.399 ao PL 6.155/2026. O Congresso concluiu a votação em 10/12 e o texto foi enviado à sanção em 11/12. A versão da Câmara mantém 2,6% para bebidas açucaradas e cobrança a partir de 02/02/2027; o Senado fez emendas, e não foi possível conferir se elas mexeram nessa parte. Segundo a Teletime, fonte não oficial, o projeto foi sancionado sem vetos e virou a Lei 15.588, publicada em 16/12/2026.",
+      "resumo": "A Câmara incorporou a MP 1.399 ao PL 6.155/2026. O Congresso concluiu a votação em 10/12 e o texto foi enviado à sanção em 11/12. A versão da Câmara mantém 2,6% para bebidas açucaradas e cobrança a partir de 02/02/2027; o Senado fez emendas, e não foi possível conferir se elas mexeram nessa parte. O projeto virou a Lei 15.588, de 15/12/2026, cujo texto está no Planalto.",
       "tema": "Imposto Seletivo",
       "titulo": "Congresso aprova regras do Imposto Seletivo no PL 6.155"
     },
@@ -202,12 +202,12 @@
     },
     {
       "id": "2026-12-16-lei-15588-imposto-seletivo",
-      "acao": "Se a empresa vende bebidas açucaradas ou alcoólicas, conferir na lei publicada as alíquotas e a data de início antes de parametrizar o ERP.",
+      "acao": "Se a empresa vende bebidas açucaradas ou alcoólicas, conferir nos Anexos IV e V da lei as alíquotas finais e a data de início antes de parametrizar o ERP.",
       "data": "2026-12-16",
-      "fonteNome": "Teletime",
-      "fonteUrl": "https://teletime.com.br/16/12/2026/governo-sanciona-cide-digital/",
-      "oficial": false,
-      "resumo": "O projeto que recebeu as regras do Imposto Seletivo de 2027 foi sancionado sem vetos e publicado no Diário Oficial de 16/12/2026, segundo a Teletime, fonte não oficial. Não foi possível abrir o texto da lei no Planalto. Por isso, as alíquotas de bebidas e a data de início da cobrança ainda precisam ser conferidas na versão final.",
+      "fonteNome": "Planalto",
+      "fonteUrl": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm",
+      "oficial": true,
+      "resumo": "A Lei 15.588, de 15/12/2026, cujo texto está no Planalto, recebeu as regras do Imposto Seletivo e adota um regime de implementação gradual. As alíquotas de bebidas açucaradas, cervejas de malte e demais bebidas alcoólicas resultam de uma alíquota inicial multiplicada por fatores de conversão listados nos anexos da lei. Até 31/12/2027, as alíquotas específicas de bebidas alcoólicas ficam zeradas, e pequenos produtores dessas bebidas têm redução na alíquota ad valorem. Os valores dos anexos e o artigo de vigência não puderam ser lidos no texto oficial e ainda precisam ser conferidos.",
       "tema": "Imposto Seletivo",
       "titulo": "PL 6.155 é sancionado e vira a Lei 15.588"
     },
@@ -233,8 +233,8 @@
     },
     {
       "id": "2027-01-04-sancao-pl-6155",
-      "data": "2026-12-16",
-      "detalhe": "O prazo ia até 04/01/2027, mas a lei foi publicada em 16/12/2026, segundo a Teletime, fonte não oficial.",
+      "data": "2026-12-15",
+      "detalhe": "O prazo ia até 04/01/2027, mas a lei foi sancionada em 15/12/2026, conforme o texto publicado no Planalto.",
       "titulo": "Sanção do PL 6.155 (Lei 15.588)"
     },
     {
