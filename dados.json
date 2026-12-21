@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-21T06:55:00-03:00",
+  "verificadoEm": "2026-12-21T16:20:00-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -224,14 +224,25 @@
     },
     {
       "id": "2026-12-19-proposta-adiamento-marco",
-      "acao": "Manter sistemas, emissão de notas com IBS e CBS e calendário de recolhimento prontos para 1º/01/2027 e acompanhar a decisão do STF sobre o acordo.",
+      "acao": "Seguir o item de 21/12/2026 sobre a homologação do acordo.",
       "data": "2026-12-19",
       "fonteNome": "Ministério da Fazenda",
       "fonteUrl": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
       "oficial": true,
-      "resumo": "Em nota conjunta de 19/12/2026, Fazenda, AGU e Comitê Gestor do IBS anunciaram que vão propor ao STF um acordo para levar o início da cobrança plena de CBS, IBS e Imposto Seletivo para 1º/03/2027. Janeiro e fevereiro seguiriam como período de testes, com PIS, Cofins, IPI e IOF-Seguros em vigor até 28/02/2027. É só uma proposta: até o STF aprovar o acordo, vale o calendário de 1º/01/2027, e a nota pede que as empresas continuem se preparando para essa data. Segundo a imprensa, o STF havia negado os pedidos de adiamento em 18/12/2026; algumas manchetes tratam o adiamento como certo, o que a nota oficial não diz.",
+      "resumo": "Em nota conjunta de 19/12/2026, Fazenda, AGU e Comitê Gestor do IBS anunciaram que iam propor ao STF um acordo para levar o início da cobrança plena de CBS, IBS e Imposto Seletivo para 1º/03/2027, com PIS, Cofins, IPI e IOF-Seguros em vigor até 28/02/2027. Atualização: o acordo foi homologado pelo ministro Dias Toffoli em 21/12/2026, ainda sujeito a referendo do plenário (veja o item de 21/12/2026).",
       "tema": "Regulamento",
       "titulo": "Governo propõe ao STF adiar cobrança de CBS, IBS e IS para março"
+    },
+    {
+      "id": "2026-12-21-toffoli-homologa-adiamento",
+      "acao": "Rever com TI e financeiro o plano de janeiro: manter PIS, Cofins e IPI em janeiro e fevereiro e acompanhar o referendo do plenário e eventuais orientações sobre as notas fiscais nesse período.",
+      "data": "2026-12-21",
+      "fonteNome": "Migalhas",
+      "fonteUrl": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027",
+      "oficial": false,
+      "resumo": "Em 21/12/2026, o ministro Dias Toffoli homologou, nas ADIs 8.053 e 8.071, o acordo entre União, Comitê Gestor do IBS e confederações empresariais. Assim, a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo fica para 1º/03/2027. Em janeiro e fevereiro continua o regime de 31/12/2026, com PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS cobrados normalmente. A decisão é monocrática e vale de imediato, mas ainda precisa ser referendada pelo plenário em sessão virtual extraordinária, ainda sem data divulgada. Fontes: imprensa (Migalhas, CNN, Exame); a notícia do STF sobre o assunto não pôde ser aberta para conferência.",
+      "tema": "Regulamento",
+      "titulo": "Toffoli homologa acordo e adia CBS, IBS e IS para 1º/03/2027"
     },
     {
       "id": "2026-12-nt-2025-002-v160",
@@ -250,8 +261,8 @@
     {
       "id": "2027-01-01-cbs",
       "data": "2027-01-01",
-      "detalhe": "Substitui PIS e Cofins. O IBS segue em 0,1%.",
-      "titulo": "início da cobrança da CBS"
+      "detalhe": "Com o acordo homologado em 21/12/2026, a CBS não começa em janeiro: PIS, Cofins e IPI continuam em janeiro e fevereiro, e a cobrança passa para 1º/03/2027, pendente de referendo do plenário.",
+      "titulo": "CBS adiada: PIS e Cofins seguem"
     },
     {
       "id": "2027-01-04-sancao-pl-6155",
@@ -268,7 +279,7 @@
     {
       "id": "2027-02-02-imposto-seletivo",
       "data": "2027-02-02",
-      "detalhe": "Começa a cobrança, com bebidas açucaradas e alcoólicas na lista.",
+      "detalhe": "Data anterior; pelo acordo homologado em 21/12/2026, o Imposto Seletivo passa a ser cobrado a partir de 1º/03/2027, pendente de referendo do plenário.",
       "titulo": "Imposto Seletivo"
     },
     {
@@ -286,8 +297,8 @@
     {
       "id": "2027-03-01-adiamento-proposto",
       "data": "2027-03-01",
-      "detalhe": "Nova data proposta em 19/12/2026 para CBS, IBS e Imposto Seletivo; depende do STF, e até lá vale 1º/01/2027.",
-      "titulo": "Cobrança plena, se o STF aprovar o acordo"
+      "detalhe": "Data fixada pelo acordo homologado por Toffoli em 21/12/2026; ainda falta o referendo do plenário do STF.",
+      "titulo": "Início da cobrança de CBS, IBS e IS"
     },
     {
       "id": "2027-03-22-nt160-producao",
