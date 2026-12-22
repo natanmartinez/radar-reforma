@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-21T16:20:00-03:00",
+  "verificadoEm": "2026-12-22T06:37:50-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -234,13 +234,24 @@
       "titulo": "Governo propõe ao STF adiar cobrança de CBS, IBS e IS para março"
     },
     {
+      "id": "2026-12-21-dino-destaque-plenario-fisico",
+      "acao": "Manter o planejamento com PIS, Cofins e IPI em janeiro e fevereiro de 2027, mas guardar um plano de contingência caso o plenário físico derrube o acordo.",
+      "data": "2026-12-21",
+      "fonteNome": "Migalhas",
+      "fonteUrl": "https://www.migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria",
+      "oficial": false,
+      "resumo": "Na noite de 21/12/2026, o ministro Flávio Dino pediu destaque no julgamento virtual que referendaria a homologação do acordo de adiamento; até então, Toffoli, Fux e Mendonça tinham votado pela confirmação. O caso recomeça no plenário presencial, em data ainda a ser marcada pelo presidente Edson Fachin. O destaque não suspende a decisão de Toffoli, que segue valendo: CBS, novas alíquotas do IBS e Imposto Seletivo só a partir de 1º/03/2027. Fonte: imprensa (Migalhas e O Tempo); as notícias do STF não puderam ser abertas para conferência.",
+      "tema": "Regulamento",
+      "titulo": "Dino pede destaque e referendo do adiamento vai ao plenário físico"
+    },
+    {
       "id": "2026-12-21-toffoli-homologa-adiamento",
       "acao": "Rever com TI e financeiro o plano de janeiro: manter PIS, Cofins e IPI em janeiro e fevereiro e acompanhar o referendo do plenário e eventuais orientações sobre as notas fiscais nesse período.",
       "data": "2026-12-21",
-      "fonteNome": "Migalhas",
-      "fonteUrl": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027",
-      "oficial": false,
-      "resumo": "Em 21/12/2026, o ministro Dias Toffoli homologou, nas ADIs 8.053 e 8.071, o acordo entre União, Comitê Gestor do IBS e confederações empresariais. Assim, a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo fica para 1º/03/2027. Em janeiro e fevereiro continua o regime de 31/12/2026, com PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS cobrados normalmente. A decisão é monocrática e vale de imediato, mas ainda precisa ser referendada pelo plenário em sessão virtual extraordinária, ainda sem data divulgada. Fontes: imprensa (Migalhas, CNN, Exame); a notícia do STF sobre o assunto não pôde ser aberta para conferência.",
+      "fonteNome": "Advocacia-Geral da União",
+      "fonteUrl": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+      "oficial": true,
+      "resumo": "Em 21/12/2026, o ministro Dias Toffoli homologou, nas ADIs 8.053 e 8.071, o acordo entre União, Comitê Gestor do IBS e confederações empresariais. Assim, a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo fica para 1º/03/2027, data que a decisão trata como excepcional e improrrogável. Em janeiro e fevereiro continua o regime de 31/12/2026, com PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS cobrados normalmente. A decisão é monocrática e vale de imediato; o referendo começou no plenário virtual, mas um pedido de destaque do ministro Flávio Dino levou o caso ao plenário físico, ainda sem data (veja o item sobre o destaque).",
       "tema": "Regulamento",
       "titulo": "Toffoli homologa acordo e adia CBS, IBS e IS para 1º/03/2027"
     },
@@ -297,7 +308,7 @@
     {
       "id": "2027-03-01-adiamento-proposto",
       "data": "2027-03-01",
-      "detalhe": "Data fixada pelo acordo homologado por Toffoli em 21/12/2026; ainda falta o referendo do plenário do STF.",
+      "detalhe": "Data fixada pelo acordo homologado por Toffoli em 21/12/2026, que segue valendo; o referendo foi levado ao plenário físico do STF por destaque de Flávio Dino, ainda sem data.",
       "titulo": "Início da cobrança de CBS, IBS e IS"
     },
     {
