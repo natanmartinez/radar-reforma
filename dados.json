@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-22T06:37:50-03:00",
+  "verificadoEm": "2026-12-23T06:37:56-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -240,7 +240,7 @@
       "fonteNome": "Migalhas",
       "fonteUrl": "https://www.migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria",
       "oficial": false,
-      "resumo": "Na noite de 21/12/2026, o ministro Flávio Dino pediu destaque no julgamento virtual que referendaria a homologação do acordo de adiamento; até então, Toffoli, Fux e Mendonça tinham votado pela confirmação. O caso recomeça no plenário presencial, em data ainda a ser marcada pelo presidente Edson Fachin. O destaque não suspende a decisão de Toffoli, que segue valendo: CBS, novas alíquotas do IBS e Imposto Seletivo só a partir de 1º/03/2027. Fonte: imprensa (Migalhas e O Tempo); as notícias do STF não puderam ser abertas para conferência.",
+      "resumo": "Na noite de 21/12/2026, o ministro Flávio Dino pediu destaque no julgamento virtual que referendaria a homologação do acordo de adiamento; até então, Toffoli, Fux e Mendonça tinham votado pela confirmação. O caso recomeça no plenário presencial, que só volta a ter sessões a partir de 1º/02/2027, em data ainda a ser marcada pelo presidente Edson Fachin. O destaque não suspende a decisão de Toffoli, que segue valendo: CBS, novas alíquotas do IBS e Imposto Seletivo só a partir de 1º/03/2027. Fonte: imprensa (Migalhas, O Tempo e ConJur); as notícias do STF não puderam ser abertas para conferência.",
       "tema": "Regulamento",
       "titulo": "Dino pede destaque e referendo do adiamento vai ao plenário físico"
     },
@@ -254,6 +254,17 @@
       "resumo": "Em 21/12/2026, o ministro Dias Toffoli homologou, nas ADIs 8.053 e 8.071, o acordo entre União, Comitê Gestor do IBS e confederações empresariais. Assim, a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo fica para 1º/03/2027, data que a decisão trata como excepcional e improrrogável. Em janeiro e fevereiro continua o regime de 31/12/2026, com PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS cobrados normalmente. A decisão é monocrática e vale de imediato; o referendo começou no plenário virtual, mas um pedido de destaque do ministro Flávio Dino levou o caso ao plenário físico, ainda sem data (veja o item sobre o destaque).",
       "tema": "Regulamento",
       "titulo": "Toffoli homologa acordo e adia CBS, IBS e IS para 1º/03/2027"
+    },
+    {
+      "id": "2026-12-22-ato-conjunto-19-importacao",
+      "acao": "Se a empresa importa insumos ou alimentos, conferir com o despachante se as taxas pagas até o desembaraço estão sendo informadas na DUIMP.",
+      "data": "2026-12-22",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf",
+      "oficial": true,
+      "resumo": "O Ato Conjunto RFB/CGIBS 19, assinado em 18/12/2026 e divulgado pelo Comitê Gestor em 22/12/2026, lista taxas que entram na base de cálculo de CBS e IBS na importação de bens materiais. Taxas pagas até a liberação da mercadoria, como a de avaliação da conformidade e as de fiscalização vegetal, passam a integrar a base. O valor é informado na DUIMP ou na DIR. Vale a partir da publicação no Diário Oficial.",
+      "tema": "Regulamento",
+      "titulo": "Ato Conjunto 19 detalha base de CBS e IBS na importação"
     },
     {
       "id": "2026-12-nt-2025-002-v160",
@@ -308,7 +319,7 @@
     {
       "id": "2027-03-01-adiamento-proposto",
       "data": "2027-03-01",
-      "detalhe": "Data fixada pelo acordo homologado por Toffoli em 21/12/2026, que segue valendo; o referendo foi levado ao plenário físico do STF por destaque de Flávio Dino, ainda sem data.",
+      "detalhe": "Data fixada pelo acordo homologado por Toffoli em 21/12/2026, que segue valendo; o referendo foi levado ao plenário físico do STF por destaque de Flávio Dino, que só retoma sessões a partir de 1º/02/2027, ainda sem data para o caso.",
       "titulo": "Início da cobrança de CBS, IBS e IS"
     },
     {
