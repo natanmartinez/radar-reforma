@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-23T06:37:56-03:00",
+  "verificadoEm": "2026-12-24T06:43:28-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -196,7 +196,7 @@
       "fonteNome": "Comitê Gestor do IBS",
       "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
       "oficial": true,
-      "resumo": "O Ato Conjunto RFB/CGIBS 15, de 14/12/2026, vale só para as apurações de janeiro a outubro de 2027. A empresa recolhe um valor estimado até o último dia útil do mês seguinte e acerta o saldo no segundo mês: até o último dia útil nas apurações até maio e até o dia 15 nas de junho a outubro. O IBS de janeiro a março foge à regra: o saldo é pago até o último dia útil de abril de 2027. Quem quita tudo até o último dia útil do mês seguinte fica dispensado da estimativa, e a importação de bens materiais está fora do regime.",
+      "resumo": "O Ato Conjunto RFB/CGIBS 15, de 14/12/2026, vale só para as apurações de janeiro a outubro de 2027. A empresa recolhe um valor estimado até o último dia útil do mês seguinte e acerta o saldo no segundo mês: até o último dia útil nas apurações até maio e até o dia 15 nas de junho a outubro. O IBS de janeiro a março foge à regra: o saldo é pago até o último dia útil de abril de 2027. Atualização: com o adiamento para 1º/03/2027, não há CBS nem IBS a recolher sobre janeiro e fevereiro, e Receita e CGIBS anunciaram em 23/12/2026 que vão ajustar os atos já publicados.",
       "tema": "Regulamento",
       "titulo": "CBS e IBS terão prazo maior de pagamento em 2027"
     },
@@ -267,6 +267,17 @@
       "titulo": "Ato Conjunto 19 detalha base de CBS e IBS na importação"
     },
     {
+      "id": "2026-12-23-comunicado-conjunto-adiamento",
+      "acao": "Parametrizar no ERP o destaque de CBS 10,4% e IBS 0,1% para 01/01/2027, manter PIS, Cofins e IPI em janeiro e fevereiro e aguardar o ajuste dos prazos de pagamento do Ato Conjunto 15.",
+      "data": "2026-12-23",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "oficial": true,
+      "resumo": "Comunicado conjunto de 23/12/2026 confirma que CBS, IBS e Imposto Seletivo só incidem a partir de 1º/03/2027; até 28/02/2027 seguem PIS, Cofins, IPI e IOF-Seguros, inclusive nas escriturações e na importação. As notas fiscais continuam com destaque de CBS e IBS pelo cronograma do Ato Conjunto 4 (alterado pelos Atos 7 e 27), mas como teste e sem recolhimento; a partir de 01/01/2027 o destaque já usa 10,4% de CBS e 0,1% de IBS, com redutores, e o do Imposto Seletivo só começa em março. Crédito de PIS/Cofins apurado em janeiro e fevereiro poderá abater a CBS a partir de março, o Programa de Conformidade de 2026 vai até 28/02/2027 e os atos já publicados serão ajustados nos próximos dias. O referendo do plenário do STF segue sem data.",
+      "tema": "Regulamento",
+      "titulo": "Receita e CGIBS confirmam 1º/03/2027 e orientam janeiro e fevereiro"
+    },
+    {
       "id": "2026-12-nt-2025-002-v160",
       "acao": "Testar no ERP o recebimento desse tipo de nota.",
       "data": "2026-12-01",
@@ -283,8 +294,14 @@
     {
       "id": "2027-01-01-cbs",
       "data": "2027-01-01",
-      "detalhe": "Com o acordo homologado em 21/12/2026, a CBS não começa em janeiro: PIS, Cofins e IPI continuam em janeiro e fevereiro, e a cobrança passa para 1º/03/2027, pendente de referendo do plenário.",
-      "titulo": "CBS adiada: PIS e Cofins seguem"
+      "detalhe": "Notas passam a destacar CBS 10,4% e IBS 0,1%, só como teste e sem recolhimento; PIS, Cofins e IPI continuam em janeiro e fevereiro, e a cobrança começa em 1º/03/2027.",
+      "titulo": "Destaque de CBS e IBS em teste"
+    },
+    {
+      "id": "2027-01-04-ambiente-beta",
+      "data": "2027-01-04",
+      "detalhe": "Fechado em 14/12/2026, volta para testes em 04/01/2027 e fecha de novo em meados de fevereiro, segundo o comunicado de 23/12/2026.",
+      "titulo": "Ambiente BETA reabre para testes"
     },
     {
       "id": "2027-01-04-sancao-pl-6155",
@@ -313,13 +330,13 @@
     {
       "id": "2027-02-26-estimativa-janeiro",
       "data": "2027-02-26",
-      "detalhe": "Último dia útil de fevereiro: primeira estimativa mensal da CBS, dispensada para quem quitar todo o saldo do mês até essa data.",
+      "detalhe": "Previsto no Ato Conjunto 15, mas com o adiamento não há CBS a recolher sobre janeiro; Receita e CGIBS anunciaram em 23/12/2026 o ajuste dos atos já publicados.",
       "titulo": "CBS de janeiro, valor estimado"
     },
     {
       "id": "2027-03-01-adiamento-proposto",
       "data": "2027-03-01",
-      "detalhe": "Data fixada pelo acordo homologado por Toffoli em 21/12/2026, que segue valendo; o referendo foi levado ao plenário físico do STF por destaque de Flávio Dino, que só retoma sessões a partir de 1º/02/2027, ainda sem data para o caso.",
+      "detalhe": "Data fixada pelo acordo homologado por Toffoli em 21/12/2026 e confirmada como improrrogável no comunicado de Receita e CGIBS de 23/12/2026; o referendo foi levado ao plenário físico do STF por destaque de Flávio Dino, ainda sem data.",
       "titulo": "Início da cobrança de CBS, IBS e IS"
     },
     {
@@ -331,7 +348,7 @@
     {
       "id": "2027-03-31-saldo-cbs-janeiro",
       "data": "2027-03-31",
-      "detalhe": "Último dia útil de março: acerto do saldo da CBS de janeiro e estimativa da CBS de fevereiro.",
+      "detalhe": "Previsto no Ato Conjunto 15, mas com o adiamento não há CBS de janeiro nem de fevereiro a recolher; aguardar o ajuste do ato anunciado em 23/12/2026.",
       "titulo": "CBS de janeiro, saldo"
     },
     {
@@ -339,6 +356,12 @@
       "data": "2027-04-05",
       "detalhe": "Produção dos eventos de pagamento antecipado e de estorno de crédito, segundo cópia não oficial da nota.",
       "titulo": "NT 2026.011, segundo grupo de eventos"
+    },
+    {
+      "id": "2027-04-16-apuracao-assistida",
+      "data": "2027-04-16",
+      "detalhe": "Começa o módulo de ajuste simplificado, referente à competência de março de 2027; em janeiro haverá um protótipo de treinamento.",
+      "titulo": "Apuração assistida definitiva"
     },
     {
       "id": "2027-04-26-nt160-etapa3",
@@ -349,7 +372,7 @@
     {
       "id": "2027-04-30-ibs-primeiro-trimestre",
       "data": "2027-04-30",
-      "detalhe": "Último dia útil de abril: pagamento do saldo do IBS das três primeiras apurações de 2027.",
+      "detalhe": "Previsto no Ato Conjunto 15 para o saldo do IBS de janeiro a março; com o adiamento só março terá IBS a recolher, e o ato deve ser ajustado, conforme comunicado de 23/12/2026.",
       "titulo": "IBS de janeiro a março"
     },
     {
