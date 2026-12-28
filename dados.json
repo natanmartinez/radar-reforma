@@ -278,6 +278,17 @@
       "titulo": "Receita e CGIBS confirmam 1º/03/2027 e orientam janeiro e fevereiro"
     },
     {
+      "id": "2026-12-28-sp-decreto-71135-beneficios-icms",
+      "acao": "Conferir se os benefícios de ICMS usados pela empresa vencem em 31/12/2026 e acompanhar o decreto específico do setor de alimentos.",
+      "data": "2026-12-28",
+      "fonteNome": "Legisweb",
+      "fonteUrl": "https://www.legisweb.com.br/noticia/?id=35423",
+      "oficial": false,
+      "resumo": "O Decreto 71.135, de 23/12/2026, publicado no DOE de 28/12/2026, estende até 31/12/2027 dezenas de benefícios do RICMS/SP, a partir de 01/01/2027. Na lista divulgada pela Legisweb, os únicos itens ligados a alimentos são o Programa de Segurança Alimentar e a levedura; os benefícios próprios do setor, como o regime especial dos fabricantes de produtos alimentícios (Decreto 51.598/2007), não aparecem. Fonte não oficial: o texto no Diário Oficial ainda não foi conferido.",
+      "tema": "ICMS SP",
+      "titulo": "SP prorroga benefícios de ICMS até 2027, mas alimentos ainda não"
+    },
+    {
       "id": "2026-12-nt-2025-002-v160",
       "acao": "Testar no ERP o recebimento desse tipo de nota.",
       "data": "2026-12-01",
