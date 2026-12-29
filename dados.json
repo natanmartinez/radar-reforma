@@ -314,6 +314,12 @@
   ],
   "prazos": [
     {
+      "id": "2026-12-31-icms-sp-art39-alimentos",
+      "data": "2026-12-31",
+      "detalhe": "Fim da carga de 12% do art. 39 do Anexo II do RICMS/SP, salvo prorrogação; até 29/12 nenhuma tinha sido publicada.",
+      "titulo": "Vence a redução de ICMS SP dos alimentos (art. 39)"
+    },
+    {
       "id": "2027-01-01-cbs",
       "data": "2027-01-01",
       "detalhe": "Notas passam a destacar CBS 10,4% e IBS 0,1%, só como teste e sem recolhimento; PIS, Cofins e IPI continuam em janeiro e fevereiro, e a cobrança começa em 1º/03/2027.",
