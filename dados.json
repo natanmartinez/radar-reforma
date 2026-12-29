@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-28T06:42:24-03:00",
+  "verificadoEm": "2026-12-29T06:43:12-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -114,12 +114,12 @@
     },
     {
       "id": "2026-12-05-nt-2026-011-eventos",
-      "acao": "Planejar com o fornecedor do ERP os testes dos novos eventos, começando pelo de devolução de vendas anteriores a 2027.",
+      "acao": "Planejar com o fornecedor do ERP os testes dos novos eventos, começando pelo de devolução de vendas anteriores a março de 2027.",
       "data": "2026-12-05",
       "fonteNome": "Comitê Gestor do IBS",
       "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf",
       "oficial": true,
-      "resumo": "A versão 1.00 foi aprovada pelo Ato Técnico Conjunto 14, que não traz datas, e substitui a parte de eventos da NT 2025.002. As datas a seguir vêm de uma cópia da nota no Portal SPED Brasil, site não oficial. Um primeiro grupo, que inclui a CBS em devoluções de vendas anteriores a 2027 e o aceite de crédito por nota de débito, entra em produção em 18/01/2027. O segundo grupo, com pagamento antecipado e estornos de crédito, entra em 05/04/2027.",
+      "resumo": "A versão 1.00 foi aprovada pelo Ato Técnico Conjunto 14, que não traz datas, e substitui a parte de eventos da NT 2025.002. As datas vêm de cópias não oficiais da nota. Um primeiro grupo, que inclui a CBS em devoluções e o aceite de crédito por nota de débito, entra em produção em 18/01/2027, com testes em 11/01/2027; pela versão 1.01, de 23/12/2026, a devolução coberta passa a ser a de vendas anteriores a março de 2027 (antes, vendas anteriores a 2027), segundo fonte não oficial. O segundo grupo, com pagamento antecipado e estornos de crédito, entra em 05/04/2027.",
       "tema": "Documentos fiscais",
       "titulo": "Eventos de IBS e CBS ganham nota técnica própria (NT 2026.011)"
     },
@@ -278,6 +278,17 @@
       "titulo": "Receita e CGIBS confirmam 1º/03/2027 e orientam janeiro e fevereiro"
     },
     {
+      "id": "2026-12-23-nt-2025-002-v162",
+      "acao": "Confirmar com o fornecedor do ERP a aplicação da versão 1.62 e qual tabela de alíquotas de teste será usada em janeiro e fevereiro.",
+      "data": "2026-12-23",
+      "fonteNome": "Portal Reforma Tributária",
+      "fonteUrl": "https://www.reformatributaria.com/documentos-fiscais/nfe-nfce-aliquotas-ibs-cbs-2026-2027-fevereiro/",
+      "oficial": false,
+      "resumo": "Segundo o Portal Reforma Tributária (fonte não oficial; o PDF no Portal da NF-e não pôde ser aberto), a versão 1.62 foi publicada em 23/12/2026 e ajusta seis regras de validação, com implantação imediata. Até 28/02/2027 a NF-e e a NFC-e aceitam tanto as alíquotas de teste de 2026 (CBS 0,9% e IBS 0,1%) quanto as de 2027 (CBS 10,4% e IBS 0,05% estadual mais 0,05% municipal), sempre só como teste, fora do total da nota. PIS e Cofins em nota de débito por pagamento antecipado são aceitos até 28/02/2027, e combustíveis passam à CBS por unidade de medida a partir de 01/03/2027. A NT 2026.011 foi para a versão 1.01, e o evento de crédito de CBS em devoluções passa a valer para vendas anteriores a março de 2027.",
+      "tema": "Documentos fiscais",
+      "titulo": "NT 2025.002 v1.62 adapta a NF-e ao adiamento para março"
+    },
+    {
       "id": "2026-12-28-sp-decreto-71135-beneficios-icms",
       "acao": "Conferir se os benefícios de ICMS usados pela empresa vencem em 31/12/2026 e acompanhar o decreto específico do setor de alimentos.",
       "data": "2026-12-28",
@@ -323,7 +334,7 @@
     {
       "id": "2027-01-18-nt-2026-011-grupo1",
       "data": "2027-01-18",
-      "detalhe": "Produção dos eventos de devolução de vendas anteriores a 2027 e de aceite de crédito por nota de débito, segundo cópia não oficial da nota.",
+      "detalhe": "Produção dos eventos de devolução de vendas anteriores a março de 2027 (pela versão 1.01) e de aceite de crédito por nota de débito, com testes em 11/01/2027, segundo fontes não oficiais.",
       "titulo": "NT 2026.011, primeiro grupo de eventos"
     },
     {
