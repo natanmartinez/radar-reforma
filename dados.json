@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-29T06:43:12-03:00",
+  "verificadoEm": "2026-12-30T06:58:00-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -298,6 +298,17 @@
       "resumo": "O Decreto 71.135, de 23/12/2026, publicado no DOE de 28/12/2026, estende até 31/12/2027 dezenas de benefícios do RICMS/SP, a partir de 01/01/2027. Na lista divulgada pela Legisweb, os únicos itens ligados a alimentos são o Programa de Segurança Alimentar e a levedura; os benefícios próprios do setor, como o regime especial dos fabricantes de produtos alimentícios (Decreto 51.598/2007), não aparecem. Fonte não oficial: o texto no Diário Oficial ainda não foi conferido.",
       "tema": "ICMS SP",
       "titulo": "SP prorroga benefícios de ICMS até 2027, mas alimentos ainda não"
+    },
+    {
+      "id": "2026-12-29-ato-conjunto-29-aliquotas-2027",
+      "acao": "Conferir se o sistema emissor usa CBS 10,4% e IBS 0,05% + 0,05% nas notas a partir de 01/01/2027, lembrando que a cobrança só começa em 1º/03/2027.",
+      "data": "2026-12-29",
+      "fonteNome": "Atlas Público",
+      "fonteUrl": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-aliquotas-de-cbs-e-ibs-115912",
+      "oficial": false,
+      "resumo": "O Ato Conjunto RFB/CGIBS 29, de 29/12/2026, publicado em edição extra do DOU no mesmo dia, vale para fatos geradores de 01/01 a 31/12/2027. A CBS parte da referência de 10,5% da Resolução do Senado 61, com redução de 0,1 ponto (10,4%), e o IBS fica em 0,05% estadual e 0,05% municipal. Também traz alíquotas para setores específicos e um redutor de 39,7% nas compras públicas. Informações do Atlas Público, fonte não oficial: o texto no DOU e no site do CGIBS não pôde ser aberto nesta verificação.",
+      "tema": "Alíquotas",
+      "titulo": "Ato Conjunto 29 fixa alíquotas de CBS e IBS para 2027"
     },
     {
       "id": "2026-12-nt-2025-002-v160",
