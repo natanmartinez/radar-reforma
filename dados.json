@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-12-31T06:55:00-03:00",
+  "verificadoEm": "2027-01-01T06:43:36-03:00",
   "itens": [
     {
       "id": "2025-01-16-alimentos-lc-214",
@@ -289,6 +289,18 @@
       "titulo": "NT 2025.002 v1.62 adapta a NF-e ao adiamento para março"
     },
     {
+      "id": "2026-12-28-nt-2026-007-v112",
+      "acao": "Pedir à TI ou ao fornecedor do emissor que confira as novas regras de rejeição antes de 18/01/2027, principalmente nas notas de devolução e importação.",
+      "data": "2026-12-28",
+      "dataTexto": "dezembro de 2026",
+      "fonteNome": "Inventti",
+      "fonteUrl": "https://inventti.com.br/reforma-tributaria-nt-2026-007-v1-12-ajusta-a-nf-e-sem-ie-e-as-validacoes-da-lcc-rfb/",
+      "oficial": false,
+      "resumo": "A versão 1.12 da NT 2026.007, sobre a emissão de NF-e por contribuinte exclusivo de IBS e CBS, ajusta regras de validação: a consulta ao cadastro da Receita deixa de rejeitar CNPJ ativo só por divergência de UF, e há novas exceções para informar ICMS na importação e ICMS de destino na devolução. Teste até 11/01/2027 e produção em 18/01/2027. Fonte não oficial (Inventti, 28/12/2026); o texto no Portal da NF-e não foi conferido nesta verificação.",
+      "tema": "Documentos fiscais",
+      "titulo": "NT 2026.007 v1.12 muda validações da NF-e sem IE e de devolução"
+    },
+    {
       "id": "2026-12-28-sp-decreto-71135-beneficios-icms",
       "acao": "Conferir se os benefícios de ICMS usados pela empresa vencem em 31/12/2026 e acompanhar o decreto específico do setor de alimentos.",
       "data": "2026-12-28",
@@ -325,12 +337,23 @@
       "id": "2026-12-30-ato-conjunto-30-datas-adiamento",
       "acao": "Conferir se algum procedimento interno usa as datas dos Atos 11, 21, 22 e 23 e não contar com ressarcimento de saldo de CBS ou IBS apurado até fevereiro.",
       "data": "2026-12-30",
-      "fonteNome": "Atlas Público",
-      "fonteUrl": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-ajustam-datas-do-ibs-e-da-cbs-ao-116256",
-      "oficial": false,
-      "resumo": "O Ato Conjunto RFB/CGIBS 30, publicado em edição extra do DOU de 30/12/2026, troca 31/12/2026 e 01/01/2027 por 28/02/2027 e 01/03/2027 nos Atos Conjuntos 11, 21, 22 e 23, com uma exceção no Ato 11. A inscrição de pessoa física no CNPJ como contribuinte passa a valer em 01/03/2027, e o saldo a recuperar existente em 28/02/2027 será desconsiderado e não poderá ser ressarcido. Segundo a notícia, o ato não trata dos prazos de pagamento do Ato Conjunto 15. Informações do Atlas Público, fonte não oficial: o texto no DOU não pôde ser aberto nesta verificação.",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+      "oficial": true,
+      "resumo": "O Ato Conjunto RFB/CGIBS 30, de 30/12/2026, trata dos efeitos da decisão do STF nas ADIs 8.053 e 8.071 e manda ler 31/12/2026 como 28/02/2027 e 01/01/2027 como 01/03/2027 nos Atos Conjuntos 11, 21, 22 e 23, com uma exceção no Ato 11. A inscrição de pessoa física no CNPJ como contribuinte passa a valer em 01/03/2027, e o saldo a recuperar existente em 28/02/2027 será desconsiderado e não poderá ser ressarcido. Os marcos das obrigações acessórias ficam mantidos, e o texto não trata dos prazos de pagamento do Ato Conjunto 15. O ato vale enquanto durarem os efeitos da decisão homologatória.",
       "tema": "Regulamento",
       "titulo": "Ato Conjunto 30 ajusta datas dos atos ao início em 1º/03/2027"
+    },
+    {
+      "id": "2026-12-30-ato-conjunto-31-combustiveis",
+      "acao": "Sem efeito direto para quem não vende combustíveis; conferir apenas se a empresa fizer alguma operação com combustíveis por volume.",
+      "data": "2026-12-30",
+      "fonteNome": "Comitê Gestor do IBS",
+      "fonteUrl": "https://cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf",
+      "oficial": true,
+      "resumo": "O Ato Conjunto RFB/CGIBS 31, de 30/12/2026, determina que, no regime específico dos combustíveis vendidos por litro, a base de cálculo de CBS e IBS use o volume convertido a 20 °C, com fórmula e tabelas de conversão próprias. As notas fiscais de incidência única e retenção devem informar o volume a 20 °C e também o volume observado, a temperatura e a massa específica. O texto prevê efeitos para fatos geradores desde 01/01/2027 e não menciona o adiamento para março.",
+      "tema": "Regulamento",
+      "titulo": "Ato Conjunto 31 fixa volume a 20 °C para CBS e IBS de combustíveis"
     },
     {
       "id": "2026-12-nt-2025-002-v160",
@@ -349,7 +372,7 @@
     {
       "id": "2026-12-31-icms-sp-art39-alimentos",
       "data": "2026-12-31",
-      "detalhe": "Fim da carga de 12% do art. 39 do Anexo II do RICMS/SP, salvo prorrogação; até 29/12 nenhuma tinha sido publicada.",
+      "detalhe": "Venceu em 31/12/2026 sem prorrogação publicada até a verificação de 01/01/2027; o governo anunciou que a renovação dos incentivos do agro e da produção de alimentos sairá em janeiro (imprensa), e a página oficial do art. 39 não pôde ser aberta.",
       "titulo": "Vence a redução de ICMS SP dos alimentos (art. 39)"
     },
     {
@@ -369,6 +392,12 @@
       "data": "2026-12-15",
       "detalhe": "O prazo ia até 04/01/2027, mas a lei foi sancionada em 15/12/2026, conforme o texto publicado no Planalto.",
       "titulo": "Sanção do PL 6.155 (Lei 15.588)"
+    },
+    {
+      "id": "2027-01-18-nt-2026-007-producao",
+      "data": "2027-01-18",
+      "detalhe": "Novas regras de validação da NF-e sem IE e de devolução entram em produção, segundo fonte não oficial.",
+      "titulo": "NT 2026.007 v1.12 em produção"
     },
     {
       "id": "2027-01-18-nt-2026-011-grupo1",
